@@ -374,7 +374,7 @@ strong {
   aspect-ratio: 1.55 / 1;
   background:
     linear-gradient(135deg, rgba(34, 211, 238, 0.12), rgba(201, 160, 82, 0.2)),
-    url('./assets/neural-bg.png') center / cover;
+    url('./assets/neural-bg.webp') center / cover;
   display: flex;
   justify-content: center;
   padding: 26px;
@@ -537,7 +537,7 @@ strong {
 .acronym-section {
   background:
     linear-gradient(rgba(10, 22, 40, 0.9), rgba(10, 22, 40, 0.94)),
-    url('./assets/neural-bg.png') center / cover;
+    url('./assets/neural-bg.webp') center / cover;
 }
 
 .acronym-grid,
@@ -817,7 +817,7 @@ strong {
 .final-cta {
   background:
     linear-gradient(rgba(10, 22, 40, 0.9), rgba(10, 22, 40, 0.96)),
-    url('./assets/neural-bg.png') center / cover;
+    url('./assets/neural-bg.webp') center / cover;
   text-align: center;
 }
 
@@ -980,7 +980,7 @@ strong {
 /* ===== HERO ===== */
 #hero {
   min-height: clamp(760px, 82vh, 840px);
-  background-image: url('/images/background-hero.png');
+  background-image: url('/images/background-hero.webp');
   background-size: cover;
   background-position: center bottom;
   background-repeat: no-repeat;
@@ -1448,7 +1448,7 @@ strong {
   .hero-mobile-raiz__image-wrap {
     background:
       linear-gradient(180deg, rgba(2, 11, 24, 0) 0%, rgba(2, 11, 24, 0) 46%, rgba(2, 11, 24, 0.82) 70%, #020b18 100%),
-      url('/images/hero-mobile-principal.png') center 15% / cover no-repeat,
+      url('/images/hero-mobile-principal.webp') center 15% / cover no-repeat,
       #06162a;
     height: clamp(560px, 128vw, 690px);
     left: 50%;
@@ -1495,7 +1495,7 @@ strong {
   .hero-mobile-raiz__image-wrap--fallback {
     background:
       linear-gradient(180deg, rgba(2, 11, 24, 0.04) 0%, rgba(2, 11, 24, 0.12) 58%, #020b18 100%),
-      url('/raiz-bg-mobile.png') center top / cover,
+      url('/raiz-bg-mobile.webp') center top / cover,
       #06162a;
   }
 

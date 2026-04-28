@@ -1,6 +1,6 @@
 import './style.css'
 
-const checkoutUrl = '#oferta'
+const checkoutUrl = 'https://pay.kiwify.com.br/0UyMd2f'
 
 const impactBullets = [
   'Motivação não é falta de caráter — é sinal de algo não resolvido na base',
@@ -59,7 +59,7 @@ const modules = [
     badge: 'PREPARAÇÃO',
     title: 'Boas-vindas e Preparação',
     icon: '🧭',
-    image: '/images/modulo-01.png',
+    image: '/images/modulo-01.webp',
     text: 'Você começa com intenção, não no automático.',
   },
   {
@@ -67,7 +67,7 @@ const modules = [
     badge: 'R | RECONHECER',
     title: 'R | Reconhecer',
     icon: '🔎',
-    image: '/images/modulo-02.png',
+    image: '/images/modulo-02.webp',
     text: 'Por que você perdeu a motivação — e o que está travando seu movimento por dentro.',
   },
   {
@@ -75,7 +75,7 @@ const modules = [
     badge: 'A | ANALISAR',
     title: 'A | Analisar',
     icon: '🧠',
-    image: '/images/modulo-03.png',
+    image: '/images/modulo-03.webp',
     text: 'O ciclo do desânimo, da ansiedade e da paralisia. Como ele funciona e por que força de vontade só piora.',
   },
   {
@@ -83,7 +83,7 @@ const modules = [
     badge: 'I | INTEGRAR',
     title: 'I | Integrar',
     icon: '🛠️',
-    image: '/images/modulo-04.png',
+    image: '/images/modulo-04.webp',
     text: 'Ferramentas práticas de terapias integrativas para aplicar no dia a dia — sem depender de condições perfeitas.',
   },
   {
@@ -91,7 +91,7 @@ const modules = [
     badge: 'Z | ZERAR E RECOMEÇAR',
     title: 'Z | Zerar e Recomeçar',
     icon: '🌅',
-    image: '/images/modulo-05.png',
+    image: '/images/modulo-05.webp',
     text: 'Um plano de 30 dias concreto. Você sai em movimento — não em espera.',
   },
 ]
@@ -146,14 +146,18 @@ document.querySelector('#app').innerHTML = `
         <div class="hero-mobile-raiz__image-wrap">
           <img
             class="hero-mobile-raiz__background-probe"
-            src="/images/hero-mobile-principal.png"
+            src="/images/hero-mobile-principal.webp"
             alt=""
             aria-hidden="true"
+            width="1122"
+            height="1402"
           />
           <img
             class="hero-mobile-raiz__fallback-person"
-            src="/dr-luis-paulo.png"
+            src="/dr-luis-paulo.webp"
             alt="Dr. Luis Paulo"
+            width="1122"
+            height="1402"
           />
         </div>
 
@@ -176,7 +180,7 @@ document.querySelector('#app').innerHTML = `
           <div>🧠 Especialista em Coach & Desenvolvimento Humano</div>
         </div>
 
-        <a href="#oferta" class="hero-mobile-raiz__cta">
+        <a href="${checkoutUrl}" class="hero-mobile-raiz__cta">
           QUERO ACESSAR O MÉTODO R.A.I.Z. →
         </a>
 
@@ -201,7 +205,7 @@ document.querySelector('#app').innerHTML = `
         </div>
         <div class="hero-right" aria-hidden="true">
           <div class="hero-photo-frame">
-            <img src="/images/hero-dr-luis-paulo-cutout.png" alt="" class="hero-photo" />
+            <img src="/images/hero-dr-luis-paulo-cutout.webp" alt="" class="hero-photo" width="1122" height="1402" />
             <div class="hero-photo-caption">
               <strong>DR. LUIS PAULO</strong>
               <span>Especialista em Desenvolvimento Humano</span>
@@ -229,7 +233,7 @@ document.querySelector('#app').innerHTML = `
         </div>
         <figure class="section-insight-card">
           <div class="section-insight-visual">
-            <img src="/images/sessao2.png" alt="Dr. Luis Paulo em atendimento, conversando com um paciente" />
+            <img src="/images/sessao2.webp" alt="Dr. Luis Paulo em atendimento, conversando com um paciente" width="1536" height="1024" loading="lazy" decoding="async" />
           </div>
           <figcaption></figcaption>
         </figure>
@@ -244,11 +248,11 @@ document.querySelector('#app').innerHTML = `
         </div>
         <div class="contrast-grid">
           <figure class="contrast-card">
-            <img src="/images/resultado-raiz.png" alt="Mulher com clareza e energia em ambiente de trabalho" />
+            <img src="/images/resultado-raiz.webp" alt="Mulher com clareza e energia em ambiente de trabalho" width="1280" height="720" loading="lazy" decoding="async" />
             <figcaption>Clareza sobre o que está travando. Energia de volta. Movimento real.</figcaption>
           </figure>
           <figure class="contrast-card">
-            <img src="/images/problema-ciclo.png" alt="Homem cansado e travado diante do trabalho" />
+            <img src="/images/problema-ciclo.webp" alt="Homem cansado e travado diante do trabalho" width="1280" height="720" loading="lazy" decoding="async" />
             <figcaption>Acorda cansado. Sabe o que fazer. Não consegue começar. Volta a se culpar. Repete.</figcaption>
           </figure>
         </div>
@@ -272,12 +276,12 @@ document.querySelector('#app').innerHTML = `
             </ul>
           </div>
           <div class="symptom-photo-grid" aria-label="Expressões de cansaço, paralisia, frustração e peso emocional">
-            <img src="/images/sintomas-alerta.png" alt="Montagem de expressões de cansaço, paralisia, frustração e peso emocional" />
+            <img src="/images/sintomas-alerta.webp" alt="Montagem de expressões de cansaço, paralisia, frustração e peso emocional" width="1448" height="1086" loading="lazy" decoding="async" />
           </div>
         </div>
         <div class="symptom-block symptom-block-reverse">
           <div class="symptom-photo-stack" aria-label="Padrões de comportamento que mantêm o ciclo ativo">
-            <img src="/images/sintomas-ciclo.png" alt="Montagem de padrões de comportamento que mantêm o ciclo ativo" />
+            <img src="/images/sintomas-ciclo.webp" alt="Montagem de padrões de comportamento que mantêm o ciclo ativo" width="1448" height="1086" loading="lazy" decoding="async" />
           </div>
           <div class="symptom-copy">
             <h2>O que está mantendo esse ciclo ativo</h2>
@@ -327,7 +331,7 @@ document.querySelector('#app').innerHTML = `
             .map(
               (module, index) => `
                 <div class="modulo-item">
-                  <img src="${module.image}" alt="Etapa" class="modulo-img" />
+                  <img src="${module.image}" alt="Etapa" class="modulo-img" width="1672" height="941" loading="lazy" decoding="async" />
                   <span class="modulo-num">${String(index + 1).padStart(2, '0')}</span>
                   <div class="modulo-texto">
                     <span class="modulo-badge">${module.badge}</span>
@@ -344,7 +348,7 @@ document.querySelector('#app').innerHTML = `
     <section class="section alt" id="quem-sou">
       <div class="container split">
         <figure class="portrait-panel">
-          <img src="/images/quem-sou.png" alt="Retrato profissional do Dr. Luis Paulo" />
+          <img src="/images/quem-sou.webp" alt="Retrato profissional do Dr. Luis Paulo" width="1122" height="1402" loading="lazy" decoding="async" />
         </figure>
         <div class="copy-block">
           <p class="eyebrow">QUEM SOU EU</p>
